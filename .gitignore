@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+cache/
+checkpoints/
+train_log.txt
+wandb/
+*.egg-info/
